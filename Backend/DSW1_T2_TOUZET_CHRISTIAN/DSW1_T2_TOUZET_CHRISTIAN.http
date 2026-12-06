@@ -1,0 +1,6 @@
+@DSW1_T2_TOUZET_CHRISTIAN_HostAddress = http://localhost:5285
+
+GET {{DSW1_T2_TOUZET_CHRISTIAN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

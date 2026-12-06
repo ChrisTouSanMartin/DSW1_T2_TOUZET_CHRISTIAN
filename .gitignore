@@ -1,0 +1,16 @@
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# Archivos compilados
+**/bin/
+**/obj/
+
+# Configuracion local de Visual Studio
+*.csproj.user
+*.suo
+*.user
+
+# Archivos temporales
+*.log

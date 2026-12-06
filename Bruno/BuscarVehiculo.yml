@@ -1,0 +1,23 @@
+info:
+  name: BuscarVehiculo
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: https://localhost:7033/api/Vehiculo/Buscar?marca=Toyota&modelo=Corolla
+  params:
+    - name: marca
+      value: Toyota
+      type: query
+    - name: modelo
+      value: Corolla
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

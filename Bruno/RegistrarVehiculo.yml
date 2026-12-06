@@ -1,0 +1,27 @@
+info:
+  name: RegistrarVehiculo
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: https://localhost:7033/api/Vehiculo
+  body:
+    type: json
+    data: |-
+      {
+        "placa": "ABC-789",
+        "marca": "Nissan",
+        "modelo": "Sentra",
+        "anio": 2025,
+        "precio": 68000,
+        "estado": "Disponible"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

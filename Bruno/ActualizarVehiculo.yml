@@ -1,0 +1,28 @@
+info:
+  name: ActualizarVehiculo
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: https://localhost:7033/api/Vehiculo
+  body:
+    type: json
+    data: |-
+      {
+          "id": 4,
+          "placa": "GHI-789",
+          "marca": "Honda",
+          "modelo": "Civic",
+          "anio": 2025,
+          "precio": 110000.00,
+          "estado": "Mantenimiento"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
